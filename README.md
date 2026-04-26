@@ -1,10 +1,10 @@
 # Sistem Fuzzy: Rekomendasi Kelayakan Saham
 
-**Nama:** Rinaldi Dasa Bahtiar
-**NIM:** H1D024065
-**Mata Kuliah:** Praktikum Kecerdasan Buatan - Responsi 1
+**Nama:** Rinaldi Dasa Bahtiar  
+**NIM:** H1D024065  
+**Mata Kuliah:** Praktikum Kecerdasan Buatan - Responsi 1  
 
-Sistem pendukung keputusan berbasis logika fuzzy untuk menganalisis kelayakan transaksi saham berdasarkan indikator teknikal dan bandarmology. Aplikasi ini menggunakan pustaka `scikit-fuzzy` untuk memproses logika fuzzy dan `Tkinter` untuk antarmuka grafis (GUI).
+Sistem pendukung keputusan berbasis logika fuzzy untuk menganalisis kelayakan transaksi saham berdasarkan indikator teknikal dan bandarmology. Aplikasi ini memakai lib `scikit-fuzzy` untuk memproses logika fuzzy dan `Tkinter` untuk antarmuka grafis (GUI).
 
 ## Fitur Utama
 - **Analisis Multi-Indikator**: Menggabungkan indikator teknikal (RSI, PSAR), volume, dan data bandarmology.
@@ -47,6 +47,3 @@ Sistem ini menggunakan 4 variabel input (Antecedent) dan 1 variabel output (Cons
 
 ### Variabel Output:
 - **Kelayakan**: `jual`, `tahan`, `beli`.
-
-## ⚖️ Lisensi
-Proyek ini dibuat untuk tujuan edukasi (Responsi Praktikum Kecerdasan Buatan).
